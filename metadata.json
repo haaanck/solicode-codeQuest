@@ -1,0 +1,6 @@
+{
+  "name": "CodeQuest",
+  "description": "Interactive step-by-step web development learning app for sessions S1 to S12 with mobile-responsive offline WebView, practice challenges, and gamified quizzes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

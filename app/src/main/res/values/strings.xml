@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">CodeQuest</string>
+    <string name="nav_roadmap">Roadmap</string>
+    <string name="nav_browser">Lessons</string>
+    <string name="nav_terminal">Terminal</string>
+    <string name="nav_progress">Progress</string>
+    <string name="nav_settings">Comfort</string>
+    <string name="hero_title">Master Web &amp; Mobile Dev</string>
+    <string name="hero_subtitle">S1 to S12 remade for mobile in plain English with simplified lessons, terminal labs, and quizzes.</string>
+    <string name="continue_learning">Continue Learning</string>
+    <string name="offline_ready">Offline Mode</string>
+    <string name="online_live">Online Sync</string>
+    <string name="step_study">1. Mobile Lesson</string>
+    <string name="step_flashcards">2. Key Takeaways</string>
+    <string name="step_challenge">3. Practice Lab</string>
+    <string name="step_quiz">4. Stage Quiz</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_forward">Navigate forward</string>
+    <string name="cd_reload">Reload page</string>
+    <string name="cd_cache_page">Save page for offline</string>
+    <string name="cd_open_stage">Open stage details</string>
+    <string name="cd_close">Close</string>
+</resources>
